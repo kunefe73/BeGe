@@ -1,0 +1,8 @@
+*.exe
+*.docx
+*.pdf
+*.xml
+*.pdb
+.vs/
+bin/
+obj/
